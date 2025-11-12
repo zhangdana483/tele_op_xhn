@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grasping Object Handles with Dual Dexterous Hands</title>
+  <meta name="description" content="一个只有标题和视频的极简静态页面" />
+  <meta name="color-scheme" content="light dark" />
+  <meta property="og:title" content="我的视频" />
+  <meta property="og:description" content="一个只有标题和视频的极简静态页面" />
+  <meta property="og:type" content="video.other" />
+  <style>
+    :root { --max: 900px; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.5; display: grid; place-items: start center; padding: 6vh 16px;
+      background: Canvas; color: CanvasText;
+    }
+    main { width: min(100%, var(--max)); }
+    h1 { font-size: clamp(20px, 4vw, 36px); margin: 0 0 16px; text-align: center; }
+    .card { background: color-mix(in oklab, Canvas 92%, CanvasText 8%);
+            border: 1px solid color-mix(in oklab, CanvasText 15%, transparent);
+            border-radius: 16px; padding: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.06); }
+    .video { display: block; width: 100%; height: auto; border-radius: 12px; }
+    footer { margin-top: 12px; text-align: center; font-size: 12px; opacity: .7; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Teleoperation of Humanoid Robots Using Virtual Reality</h1>
+    <section class="card">
+      <!--
+        把你的视频文件命名为 video.mp4 并放在和本页面同一目录；
+        或者把下面的 src 改为你的外链（例如 https://example.com/video.mp4）。
+        建议使用 H.264 + AAC 的 .mp4 以便浏览器广泛兼容。
+      -->
+      <video class="video" src="video.mp4" controls preload="metadata" playsinline poster="poster.jpg">
+        您的浏览器不支持 HTML5 视频。
+      </video>
+      <footer>© <span id="y"></span> ***</footer>
+    </section>
+  </main>
+  <script>
+    // 自动更新页脚年份
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
